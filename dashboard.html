@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="heading">
+                <h2>Sticky notes</h2>
+            </div>
+
+            <div class="navlinks">
+                <a class="link active" href="#dashboard.html">Dashboard</a>
+                <a class="link" href="#highUrgency.html">High Urgency</a>
+                <a class="link" href="#shortterm.html">Short term</a>
+                <a class="link" href="#longterm.html">Long term</a>
+                <a class="link" href="#reminder.html">Reminder</a>
+                <a class="link" href="#todo.html">To-do list</a>
+            </div>
+            <a href="profile.html" class="profile">
+                <span class="avatar">A</span>
+                <span>Alpesh<br><small>View profile</small></span>
+            </a>
+            <div class="logout-btn">
+                <a id="logout" href="#index.html">Log out</a>
+            </div>
+        </aside>
+
+
+        <main class="content">
+                <div class="greetings">
+                    <h1>Hello , Alpesh</h1>
+                    <h2>here whats let to do.</h2>
+                </div>
+                <div class="cards">
+                    <div id="box1" class="box">
+                        <div class="icon">🔥</div>
+                        <h1>High urgency</h1>
+                        <p class="count">1</p>
+                        <p class="remain">left</p>
+                        <button class="addbtn">+ Add</button>
+                    </div>
+                    <div id="box2" class="box">
+                        <div class="icon">⏰</div>
+                        <h1>Short term</h1>
+                        <p class="count">1</p>
+                        <p class="remain">left</p>
+                        <button class="addbtn">+ Add</button>
+                    </div>
+                    <div id="box3" class="box">
+                        <div class="icon">🎯</div>
+                        <h1>Long term</h1>
+                        <p class="count">1</p>
+                        <p class="remain">left</p>
+                        <button class="addbtn">+ Add</button>
+                    </div>
+                    <div id="box4" class="box">
+                        <div class="icon">🔔</div>
+                        <h1>Reminder</h1>
+                        <p class="count">1</p>
+                        <p class="remain">left</p>
+                        <button class="addbtn">+ Add</button>
+                    </div>
+
+                    <div id="box5" class="box">
+                        <div class="icon">✅</div>
+                        <h1>To-do list</h1>
+                        <p class="count">3</p>
+                        <p class="remain">left</p>
+                        <a class="addbtn">View list</a>
+                    </div>
+                </div>
+
+                <div class="bottom">
+                    <div class="progress">
+                        <h2>Your progress</h2>
+
+                        <p>High urgency · 2 of 3 done</p>
+                        <div class="track"><div class="fill red"></div></div>
+
+                        <p>Short term · 1 of 2 done</p>
+                        <div class="track"><div class="fill blue"></div></div>
+
+                        <p>Long term · 0 of 1 done</p>
+                        <div class="track"><div class="fill green"></div></div>
+
+                        <p>Reminder · 3 of 4 done</p>
+                        <div class="track"><div class="fill yellow"></div></div>
+
+                        <p>To-do list · 2 of 5 done</p>
+                        <div class="track"><div class="fill purple"></div></div>
+                    </div>
+                </div>
+        </main>
+    </div>
+</body>
+</html>

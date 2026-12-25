@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #EFF6FF;
+}
+.nav{
+    display: flex;
+    background-color: #0F2A4A;
+    height: 90px;
+    border-radius: 5px;
+    align-items: center;
+    padding: 10px;
+}
+.heading h2{
+    color: #EFF6FF;
+}
+.registration {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.login, .register {
+    padding: 8px 18px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.login { color: #EFF6FF; }
+
+.register {
+    background-color: #7DD3FC;
+    color: #0F2A4A;
+    border-radius: 18px;
+}
+h1,p{
+    text-align: center;
+    margin-top: 1%;
+}
+#line2{
+    color: #2563EB;
+}
+#line3{
+    font-size: 20px;
+}
+.notes{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 20px;
+}
+.box{
+    width: 220px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+    row-gap: 25px;
+    /* flex-wrap: wrap; */
+    font-family:sans-serif;
+    position: relative;
+}
+.box h2{
+    text-align: center;
+}
+#box1{
+    background-color: #FECACA;
+}
+#box2{
+    background-color:#BAE6FD ;
+}
+#box3{
+    background-color: #BBF7D0;
+}
+#box4{
+    background-color: #FEF08A;
+}
+#box5{
+    background-color: #DDD6FE
+}
+.getstart{
+    display: block;
+    width: fit-content;
+    text-decoration: none;
+    margin: 40px auto;
+    padding: 15px 30px;
+    font-size: 25px;
+    background-color:#2563EB;
+    color: whitesmoke;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.box{
+    transition: transform 0.3s,box-shadow 0.3s;
+}
+.box:nth-child(odd)  { transform: rotate(-2deg); }
+.box:nth-child(even) { transform: rotate(2deg); }
+
+#box1:hover,
+#box3:hover,
+#box5:hover{
+    transform: translateY(-10px) rotate(2deg);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.18);
+}
+#box2:hover,
+#box4:hover {
+    transform: translateY(-10px) rotate(-2deg);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.18);
+}
+
+.box::before{
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 70px;
+    height: 24px;
+    background-color: rgba(100, 130, 170, 0.4);
+    transform: translateX(-50%) rotate(-3deg);
+}
