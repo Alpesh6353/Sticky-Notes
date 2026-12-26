@@ -1,0 +1,200 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #EFF6FF;
+}
+.layout{
+    display: flex;
+}
+.sidebar{
+    width: 250px;
+    flex-shrink: 0;
+    min-height: 100vh;
+    background-color: #0F2A4A;
+    display: flex;
+    flex-direction: column;
+    row-gap:20px;
+    padding: 20px;
+}
+.heading{
+    margin-top: 30px;
+    color: #EFF6FF;
+    font-size: 20px;
+}
+.navlinks{
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    padding: 8px;
+}
+.link{
+    padding: 8px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #E5EDF8;
+    font-size: 20px;
+}
+
+.logout-btn{
+    margin-top: 10%;
+}
+.active{
+    background-color: #2563EB;
+}
+.link:hover {
+    background-color: #1E456F;
+}
+
+.link.active:hover {
+    background-color: #2563EB;
+}
+#logout{
+    text-decoration: none;
+    font-size: 22px;
+    padding: 15px;
+    color: #7DD3FC;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #EFF6FF;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 15px;
+}
+.profile:hover{
+    background-color: #1E456F;
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #7DD3FC;
+    color: #0F2A4A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.content{
+    flex: 1;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #e9ebee;   
+    padding: 30px; 
+    row-gap: 30px;
+}
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 25px;
+    background-color: #0F2A4A;
+    color: #EFF6FF;
+    border-radius: 25px;
+    border-bottom: 8px solid gray;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+.todolist{
+    background-color: white;
+    border-radius: 20px;
+    overflow-y: auto;
+    flex: 1;
+    padding: 45px 25px 25px 25px;
+    display: flex;
+    flex-direction: column;
+    background-color: #DBEAFE;                 /* dotted board */
+    background-image: radial-gradient(#93B4E8 1.5px, transparent 1.5px);
+    background-size: 16px 16px;
+}
+.rings {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -20px;        /* pulls the notepad up under the rings */
+    position: relative;
+    /* z-index: 1;                  keeps rings in front */
+}
+
+.rings span {
+    width: 20px;
+    height: 38px;
+    border-radius: 8px;
+    background-color: #64748B;
+}
+.list-content{
+    background-color: white;
+    border-radius: 15px;
+    padding: 35px 25px 25px 45px;
+    border-top: 20px solid rgb(188, 184, 184);
+}
+.search{
+    display: flex;
+    padding: 5px 0px;
+    gap: 10px;
+}
+#addtask{
+    flex:1;  
+    min-width: 0;
+    height: 50px;
+    padding: 10px 15px;
+    border: 2px solid #93C5FD;
+    border-radius: 25px;
+    font-size: 18px;
+}
+.btn{
+    height: 50px;
+    padding: 0px 35px;
+    flex-shrink: 0;
+    font-size: 18px;
+    border-radius: 20px;
+    border: none ;
+    background-color: #2563EB;
+    color: white;
+    cursor: pointer;
+}
+.list1{
+    display: flex;
+    padding: 20px 40px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid gray ;
+}
+.Checkbox:checked + label {
+    text-decoration: line-through;
+    color: gray;
+}
+.Checkbox{
+    width: 20px;
+    height: 20px;
+    background-color: gainsboro;
+}
+label{
+    font-size: 25px;
+}
+.addlist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.edit,.delete{
+    height: 40px;
+    width: 60px;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: white;
+}

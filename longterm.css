@@ -1,0 +1,187 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #EFF6FF;
+}
+.layout{
+    display: flex;
+}
+.sidebar{
+    width: 250px;
+    flex-shrink: 0;
+    min-height: 100vh;
+    background-color: #0F2A4A;
+    display: flex;
+    flex-direction: column;
+    row-gap:20px;
+    padding: 20px;
+}
+.heading{
+    margin-top: 30px;
+    color: #EFF6FF;
+    font-size: 20px;
+}
+.navlinks{
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+    padding: 8px;
+}
+.link{
+    padding: 8px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #E5EDF8;
+    font-size: 20px;
+}
+
+.logout-btn{
+    margin-top: 10%;
+}
+.active{
+    background-color: #2563EB;
+}
+.link:hover {
+    background-color: #1E456F;
+}
+
+.link.active:hover {
+    background-color: #2563EB;
+}
+#logout{
+    text-decoration: none;
+    font-size: 22px;
+    padding: 15px;
+    color: #7DD3FC;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #EFF6FF;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 15px;
+}
+.profile:hover{
+    background-color: #1E456F;
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #7DD3FC;
+    color: #0F2A4A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.content{
+    flex: 1;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #e9ebee;   
+    padding: 30px; 
+}
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 25px;
+    background-color: #0F2A4A;
+    color: #EFF6FF;
+    border-radius: 25px;
+    border-bottom: 8px solid #BBF7D0;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+.addnote{
+    height: 50px;
+    width: 120px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: #2563EB;
+    color: whitesmoke;
+}
+.icon{
+    font-size: 40px;
+}
+.board {
+    flex: 1;                   /* fills the remaining height */
+    min-height: 0;
+    margin-top: 18px;
+    overflow-y: auto;         /* auto means show a scrollbar only when the content doesn't fit. It works together with these: */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 30px;            /* lets it scroll instead of growing */
+    align-items: start;      /* opening one note won't stretch its row */
+    align-content:start;    /* rows stay together at the top */
+    background-color: #DBEAFE;
+    background-image: radial-gradient(#93B4E8 1.5px, transparent 1.5px);
+    row-gap: 50px;
+    column-gap: 90px;
+    background-size: 16px 16px;
+    border: 3px solid #93C5FD;
+    border-radius: 18px;
+    padding: 20px;
+}
+.box{
+    min-height: 260px;
+    background-color:#BBF7D0; ;
+    border-radius: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+}
+summary{
+    color: #2563EB;
+    cursor: pointer;
+}
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.done,.edit,.delete{
+    width: 80px;
+    border-radius: 15px;
+    border: none;
+    padding: 5px;
+}
+.box::before{
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 70px;
+    height: 24px;
+    background-color: rgba(100, 130, 170, 0.4);
+    transform: translateX(-50%) rotate(-3deg);
+}
+#box1,#box3{
+    transform: rotate(-2deg);
+}
+#box2,#box4{
+    transform: rotate(2deg);
+}
+.duedate{
+    max-width: 70px;
+    background-color:#1E456F;
+    padding: 5px;
+    color: white;
+    border-radius:15px ;
+}
