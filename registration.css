@@ -1,0 +1,164 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    min-height: 100vh;
+    background-color: #EFF6FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    height: 90vh;
+    width: 60vw;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;       /* trims the halves to the card's rounded shape */
+}
+.leftside{
+    height: 100%;
+    width: 50%;
+    background-color: #0F2A4A;
+    /* border-radius: 20px; */
+    padding: 10px 30px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    justify-content: space-evenly;
+}
+span{
+    color: #2563EB;
+}
+.head{
+    color: #EFF6FF;
+}
+.slogan{
+    color: #EFF6FF;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.box{
+    height: 80px;
+    width: 150px;
+    background-color: aquamarine;
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.todo{
+    width: 90%;
+    height: 100px;
+    background-color: antiquewhite;
+    border-radius: 15px;
+}
+#box1{
+    background-color: #FECACA;
+}
+#box2{
+    background-color:#BAE6FD ;
+}
+#box3{
+    background-color: #BBF7D0;
+}
+#box4{
+    background-color: #FEF08A;
+}
+.box::before{
+    content: "";
+    position: absolute;
+    top: -10px;
+    /* left: 50px; */
+    height: 20px;
+    width: 50px;
+    background-color: rgba(100, 130, 170, 0.4);
+    transform: translateX(-10%) rotate(-2deg);
+}
+#box1,#box4{
+    transform: rotate(-2deg)
+}
+#box2,#box3{
+    transform: rotate(2deg);
+}
+.todo{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #DDD6FE;
+}
+.list{
+    display: flex;
+    align-items: center;
+}
+.two{
+    text-decoration: line-through;
+}
+label{
+    font-size: 16px;
+}
+.Checkbox{
+    height: 15px;
+    width: 15px;
+}
+.rightside{
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    /* border-radius: 20px; */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.accountcreation{
+    text-align: center;
+}
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #93C5FD;
+    border-radius: 10px;
+    margin-bottom: 8px;        /* space before the next label */
+}
+
+.register-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background-color: #2563EB;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-form p {
+    text-align: center;
+}
+.rules{
+    padding: 20px 0px;
+    border-radius: 20px;
+}
+.rules p {
+    text-align: start;
+    margin-bottom: 6px;
+}
+.rules ul {
+    list-style-type: "→ ";
+    list-style-position: inside;     /* arrows stay inside the list */
+}
+a{
+    text-decoration: none;
+}

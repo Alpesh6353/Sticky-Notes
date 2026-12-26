@@ -96,7 +96,9 @@ body{
     gap: 15px;
     padding: 20px 25px;
     background-color: #0F2A4A;
+    background: linear-gradient(135deg, #0F2A4A, #2563EB);
     color: #EFF6FF;
+    box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2);
     border-radius: 25px;
     border-bottom: 8px solid #BAE6FD ;
 }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="heading">
+                <h2>Sticky notes</h2>
+            </div>
+
+            <div class="navlinks">
+                <a class="link" href="dashboard.html">Dashboard</a>
+                <a class="link" href="highUrgency.html">High Urgency</a>
+                <a class="link" href="shortterm.html">Short term</a>
+                <a class="link" href="longterm.html">Long term</a>
+                <a class="link" href="reminder.html">Reminder</a>
+                <a class="link" href="todo.html">To-do list</a>
+            </div>
+            <a href="profile.html" class="profile active">
+                <span class="avatar">A</span>
+                <span>Alpesh<br><small>View profile</small></span>
+            </a>
+            <div class="logout-btn">
+                <a id="logout" href="index.html">Log out</a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="page-header">
+                <div class="bigavatar">A</div>
+                <div class="title">
+                    <h1>Alpesh</h1>
+                    <p>alpesh@example.com</p>
+                </div>
+            </div>
+
+            <div class="editbox">
+                <h2>Edit profile</h2>
+
+                <form class="edit-form">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" value="Alpesh" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" value="alpesh@example.com" required>
+
+                    <label for="password">New password</label>
+                    <input type="password" id="password" placeholder="Enter new password">
+
+                    <label for="confirm">Confirm password</label>
+                    <input type="password" id="confirm" placeholder="Type it again">
+
+                    <div class="formbtns">
+                        <button type="reset" class="cancel">Cancel</button>
+                        <button type="submit" class="save">Save changes</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

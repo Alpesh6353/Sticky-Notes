@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+    <div class="main">
+        <div class="leftside">
+            <h1 class="head">📌 Sticky Notes</h1>
+            <h1 class="slogan">Note it down. <br><span>Tick it off</span></h1>
+
+            <div class="container">
+                <div id="box1" class="box">
+                    <h3>🔥 Urgent</h3>
+                </div>
+                <div id="box2" class="box">
+                     <h3>⏰ Short term</h3>
+                </div>
+                <div id="box3" class="box">
+                     <h3>🎯 Long term</h3>
+                </div>
+                <div id="box4" class="box">
+                     <h3>🔔 Reminder</h3>
+                </div>
+            </div>
+
+            <div class="todo">
+                <div class="list one">
+                    <h3>✅ To-do list</h3>
+                </div>
+
+                <div class="list two">
+                    <h3>✅ Make a plane</h3>
+                </div>
+
+                <div class="list three">
+                    <h3>☐ Finish it today</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="rightside">
+
+             <div class="accountcreation">
+                <h1>Create Account</h1>
+                <p>It takes less than a minute</p>
+             </div>
+
+             <div class="Form">
+                <form class="register-form" action="login.html">
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="At least 8 characters" minlength="8" required>
+
+                    <label for="confirm">Confirm password:</label>
+                    <input type="password" id="confirm" placeholder="Type it again" required>
+
+
+                    <div class="rules">
+                        <p>Your password must have:</p>
+                        <ul>
+                            <li>At least 8 characters</li>
+                            <li>At least one capital letter (A–Z)</li>
+                            <li>At least one small letter (a–z)</li>
+                            <li>At least one number (0–9)</li>
+                            <li>At least one special character (@ # $ !)</li>
+                        </ul>
+                    </div>
+                    <button type="submit">Register</button>
+                    <p>Already have an account? <a href="login.html">Log in</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

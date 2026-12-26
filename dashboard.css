@@ -86,6 +86,14 @@ body{
     display: flex;
     flex-direction: column;
 }
+.greetings{
+    background: linear-gradient(135deg, #0F2A4A, #2563EB);
+    color: #EFF6FF;
+    padding: 20px 25px;
+    border-radius: 25px;
+    border-bottom: 8px solid #7DD3FC;
+    box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2);
+}
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));

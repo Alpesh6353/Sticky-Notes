@@ -99,6 +99,8 @@ body{
     color: #EFF6FF;
     border-radius: 25px;
     border-bottom: 8px solid #BBF7D0;
+    background: linear-gradient(135deg, #0F2A4A, #2563EB);
+    box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2);
 }
 .title{
     display: flex;
