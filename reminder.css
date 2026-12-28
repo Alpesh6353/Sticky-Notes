@@ -3,8 +3,15 @@
     margin: 0;
     padding: 0;
 }
-body{
-    background-color: #EFF6FF;
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #04245C,
+        #0757C9,
+        #1B1E86
+    );
+    color: #07163D;
 }
 .layout{
     display: flex;
@@ -13,7 +20,15 @@ body{
     width: 250px;
     flex-shrink: 0;
     min-height: 100vh;
-    background-color: #0F2A4A;
+    background: 
+        radial-gradient(ellipse 130% 75% at -25% 52%, transparent 68%, #1596D23D 69%, transparent 92%),
+        radial-gradient(ellipse 150% 55% at -20% 105%, #0B5FC480 60%, transparent 61%),
+        linear-gradient(
+        180deg,
+        #021B48,
+        #04367A,
+        #042A66
+    );
     display: flex;
     flex-direction: column;
     row-gap:20px;
@@ -28,7 +43,9 @@ body{
     display: flex;
     flex-direction: column;
     row-gap: 25px;
-    padding: 8px;
+    padding: 20px;
+    border-top: 2px solid gainsboro;
+    border-bottom: 2px solid gainsboro;
 }
 .link{
     padding: 8px;
@@ -63,18 +80,23 @@ body{
     gap: 10px;
     color: #EFF6FF;
     text-decoration: none;
-    padding: 8px;
-    border-radius: 15px;
+    padding: 8px 8px 20px 8px;
+    /* border-radius: 15px; */
+}
+.Profile{
+    border-bottom: 2px solid gainsboro;
+    padding-bottom: 10px;
 }
 .profile:hover{
     background-color: #1E456F;
+    border-radius: 20px;
 }
 .avatar {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background-color: #7DD3FC;
-    color: #0F2A4A;
+    background-color: #10C993;
+    color: #FFFFFF;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -85,7 +107,7 @@ body{
     height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: #e9ebee;   
+    background-color: transparent;   
     padding: 30px; 
 }
 .page-header {
@@ -96,7 +118,15 @@ body{
     gap: 15px;
     padding: 20px 25px;
     background-color: #0F2A4A;
-    background: linear-gradient(135deg, #0F2A4A, #2563EB);
+    background: 
+        radial-gradient(ellipse 45% 130% at 103% 120%, #FFFFFF38 60%, transparent 61%),
+        radial-gradient(ellipse 55% 110% at 100% 125%, #FFFFFF24 65%, transparent 66%),
+        linear-gradient(
+        110deg,
+        #3A2BC4,
+        #0099E6,
+        #0BE8A0
+    );
     color: #EFF6FF;
     box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2);
     border-radius: 25px;
@@ -114,6 +144,7 @@ body{
     border-radius: 20px;
     background-color: #2563EB;
     color: whitesmoke;
+    cursor: pointer;
 }
 .icon{
     font-size: 40px;
@@ -139,7 +170,6 @@ body{
 }
 .box{
     min-height: 260px;
-    background-color:#FEF08A;
     border-radius: 20px;
     margin-top: 20px;
     display: flex;
@@ -148,6 +178,9 @@ body{
     justify-content: center;
     padding: 20px;
     position: relative;
+    background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #FF980033 62%, transparent 63%),
+        linear-gradient(135deg, #FFE5B8, #FFAD3D);
 }
 summary{
     color: #2563EB;
@@ -163,6 +196,7 @@ summary{
     border-radius: 15px;
     border: none;
     padding: 5px;
+    cursor: pointer;
 }
 .box::before{
     content: "";

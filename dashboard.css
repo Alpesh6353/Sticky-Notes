@@ -3,8 +3,15 @@
     margin: 0;
     padding: 0;
 }
-body{
-    background-color: #EFF6FF;
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #04245C,
+        #0757C9,
+        #1B1E86
+    );
+    color: #07163D;
 }
 .layout{
     display: flex;
@@ -12,11 +19,18 @@ body{
 .sidebar{
     width: 250px;
     flex-shrink: 0;
-    min-height: 100vh;
-    background-color: #0F2A4A;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    overflow-y: auto;
+    background:
+        radial-gradient(ellipse 130% 75% at -25% 52%, transparent 68%, #1596D23D 69%, transparent 92%),
+        radial-gradient(ellipse 150% 55% at -20% 105%, #0B5FC480 60%, transparent 61%),
+        linear-gradient(180deg, #021B48, #04367A, #042A66);
     display: flex;
     flex-direction: column;
-    row-gap:20px;
+    row-gap: 20px;
     padding: 20px;
 }
 .heading{
@@ -28,7 +42,9 @@ body{
     display: flex;
     flex-direction: column;
     row-gap: 25px;
-    padding: 8px;
+    padding: 20px;
+    border-top: 2px solid gainsboro;
+    border-bottom: 2px solid gainsboro;
 }
 .link{
     padding: 8px;
@@ -41,9 +57,10 @@ body{
 .logout-btn{
     margin-top: 10%;
 }
-.active{
+.active {
     background-color: #2563EB;
 }
+
 .link:hover {
     background-color: #1E456F;
 }
@@ -51,7 +68,8 @@ body{
 .link.active:hover {
     background-color: #2563EB;
 }
-#logout{
+
+#logout {
     text-decoration: none;
     font-size: 22px;
     padding: 15px;
@@ -63,36 +81,61 @@ body{
     gap: 10px;
     color: #EFF6FF;
     text-decoration: none;
-    padding: 8px;
-    border-radius: 15px;
+    padding: 8px 8px 20px 8px;
+    /* border-radius: 15px; */
+}
+.Profile{
+    border-bottom: 2px solid gainsboro;
+    padding-bottom: 10px;
 }
 .profile:hover{
     background-color: #1E456F;
+    border-radius: 20px;
 }
 .avatar {
     width: 40px;
     height: 40px;
+    min-width: 40px;
+    min-height: 40px;
     border-radius: 50%;
-    background-color: #7DD3FC;
-    color: #0F2A4A;
+    background-color: #10C993;
+    color: #FFFFFF;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: bold;
+    font-size: 16px;
 }
+
 .content{
     flex: 1;                  
     padding: 15px;
     display: flex;
     flex-direction: column;
 }
+.profileimage{
+    font-size: 50px;
+}
 .greetings{
-    background: linear-gradient(135deg, #0F2A4A, #2563EB);
+    /* background: linear-gradient(135deg, #0F2A4A, #2563EB); */
+    background: 
+        radial-gradient(ellipse 45% 130% at 103% 120%, #FFFFFF38 60%, transparent 61%),
+        radial-gradient(ellipse 55% 110% at 100% 125%, #FFFFFF24 65%, transparent 66%),
+        linear-gradient(
+        110deg,
+        #3A2BC4,
+        #0099E6,
+        #0BE8A0
+    );
+    border: 2px solid #3FD8E8;
+    box-shadow: 0 5px 20px #00000030;
     color: #EFF6FF;
     padding: 20px 25px;
     border-radius: 25px;
-    border-bottom: 8px solid #7DD3FC;
-    box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2);
+    /* border-bottom: 8px solid #7DD3FC; */
+    /* box-shadow: 0 10px 25px rgba(15, 42, 74, 0.2); */
+    display: flex;
+    gap: 20px;
 }
 .cards {
     display: grid;
@@ -120,33 +163,54 @@ body{
     height: 30px;
     font-size: 18px;
     border-radius: 20px;
-    background-color: whitesmoke;
+    /* background-color: whitesmoke; */
     border: none;
     cursor: pointer;
     padding: 2px 18px;
+    border: 2px solid #FFFFFF;
+    background: #FFFFFF70;
+    color: #101442;
 }
 #box5 a{
-    background-color: whitesmoke;
+    /* background-color: whitesmoke; */
     text-align: center;
     padding: 5px 0px;
+    border: 2px solid #FFFFFF;
+    background: #FFFFFF70;
+    color: #101442;
 }
 .count{
     font-size: 40px;
 }
 #box1{
-    background-color: #FECACA;
+    /* background-color: #FECACA; */
+    background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #FF4F8740 62%, transparent 63%),
+        linear-gradient(135deg, #FFC4CC, #FF5F95);
 }
 #box2{
-    background-color:#BAE6FD ;
+    /* background-color:#BAE6FD ; */
+    background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #008CFF33 62%, transparent 63%),
+        linear-gradient(135deg, #BDEBFF, #2BB5FF);
 }
 #box3{
-    background-color: #BBF7D0;
+    /* background-color: #BBF7D0; */
+    background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #00D89A33 62%, transparent 63%),
+        linear-gradient(135deg, #B5FAD3, #2FE3A8);
 }
 #box4{
-    background-color: #FEF08A;
+    /* background-color: #FEF08A; */
+     background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #FF980033 62%, transparent 63%),
+        linear-gradient(135deg, #FFE5B8, #FFAD3D);
 }
 #box5{
-    background-color: #DDD6FE
+    /* background-color: #DDD6FE */
+     background: 
+        radial-gradient(ellipse 110% 65% at 115% 100%, #8B4DFF33 62%, transparent 63%),
+        linear-gradient(135deg, #E3D4FF, #A873FA);
 }
 .bottom{
     display: flex;
@@ -155,16 +219,25 @@ body{
 }
 .progress{
     min-height: 300px;
-    background-color: white;   /* stands out better on your page */
     border-radius: 15px;
     padding: 20px;
+     background: 
+        radial-gradient(ellipse 45% 120% at 105% 105%, #9BEAF570 60%, transparent 61%),
+        radial-gradient(ellipse 30% 140% at 100% 70%, #FFFFFF80 60%, transparent 61%),
+        linear-gradient(
+        135deg,
+        #EEF2FF,
+        #CDEBFA
+    );
+    border-radius: 22px;
+    box-shadow: 0 8px 20px #00000025;
 }
 .progress{ 
     flex: 3 1 300px; 
 }
 .track {
     height: 10px;
-    background-color: #E5EDF8;
+    background-color: #D3DCEF;
     border-radius: 4px;
     margin: 6px 0 16px;     /* top right-left down */
 
@@ -178,17 +251,17 @@ body{
 }
 
 .red{width: 67%;
-    background-color: #EF4444;
+    background-color: #F93B55;
 }
 .blue{ width: 50%; 
-    background-color: #0EA5E9; 
+    background-color: #0599E5; 
 }
 .green{ width: 0;  
     background-color: #22C55E; 
 }
 .yellow{ width: 75%; 
-    background-color: #EAB308; 
+    background-color: #FBB000; 
 }
 .purple{ width: 40%; 
-    background-color: #7C6CE0; 
+    background-color: #9A6CF8; 
 }

@@ -14,19 +14,21 @@
             </div>
 
             <div class="navlinks">
-                <a class="link" href="dashboard.html">Dashboard</a>
-                <a class="link active" href="highUrgency.html">High Urgency</a>
-                <a class="link" href="shortterm.html">Short term</a>
-                <a class="link" href="longterm.html">Long term</a>
-                <a class="link" href="reminder.html">Reminder</a>
-                <a class="link" href="todo.html">To-do list</a>
+                <a class="link" href="dashboard.html">🏠 Dashboard</a>
+                <a class="link active" href="highUrgency.html">⚠️ High Urgency</a>
+                <a class="link" href="shortterm.html">🗓️ Short term</a>
+                <a class="link" href="longterm.html">🕒 Long term</a>
+                <a class="link" href="reminder.html">🔔 Reminder</a>
+                <a class="link" href="todo.html">📑 To-do list</a>
             </div>
-            <a href="profile.html" class="profile">
+            <div class="Profile">
+                <a href="profile.html" class="profile">
                 <span class="avatar">A</span>
                 <span>Alpesh<br><small>View profile</small></span>
             </a>
+            </div>
             <div class="logout-btn">
-                <a id="logout" href="index.html">Log out</a>
+                <a id="logout" href="index.html">🚪 Log out</a>
             </div>
         </aside>
 
@@ -126,5 +128,43 @@
             </div>
         </main>
     </div>
+
+    <dialog id="notedialog">
+        <form action="dialog" class="noteform">
+            <h2>Urgent note</h2>
+            <label for="title">Title</label>
+        <input type="text" id="title" required>
+
+        <label for="summary">Short description</label>
+        <input type="text" id="summary" required>
+
+        <label for="detail">More details</label>
+        <textarea id="detail" rows="4"></textarea>
+
+        <label for="date">Due date</label>
+        <input type="text" id="date" placeholder="e.g. 26 December">
+
+        <button type="submit" id="save" >Save</button>
+        <button type="button" id="cancel">Cancel</button>
+        </form>
+    </dialog>
+
+    <!-- <template id="notetemplate">
+        <div class="box">
+            <h3></h3>
+            <p class="summary"></p>
+            <details>
+                <summary>Read more</summary>
+                <p class="detail"></p>
+            </details>
+            <p class="duedate"></p>
+            <div class="buttons">
+                <button class="done">✅ Done</button>
+                <button class="edit">✏️ Edit</button>
+                <button class="delete">🗑️ Delete</button>
+            </div>
+        </div>
+    </template> -->
+    <script src="script.js"></script>
 </body>
 </html>

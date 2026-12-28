@@ -3,9 +3,15 @@
     margin: 0;
     padding: 0;
 }
-body{
-    background-color: #EFF6FF;
-    font-family: Arial, sans-serif;
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #04245C,
+        #0757C9,
+        #1B1E86
+    );
+    color: #07163D;
 }
 .layout{
     display: flex;
@@ -16,7 +22,15 @@ body{
     width: 250px;
     flex-shrink: 0;
     min-height: 100vh;
-    background-color: #0F2A4A;
+    background: 
+        radial-gradient(ellipse 130% 75% at -25% 52%, transparent 68%, #1596D23D 69%, transparent 92%),
+        radial-gradient(ellipse 150% 55% at -20% 105%, #0B5FC480 60%, transparent 61%),
+        linear-gradient(
+        180deg,
+        #021B48,
+        #04367A,
+        #042A66
+    );
     display: flex;
     flex-direction: column;
     row-gap: 20px;
@@ -31,7 +45,20 @@ body{
     display: flex;
     flex-direction: column;
     row-gap: 25px;
-    padding: 8px;
+    padding: 20px;
+    border-top: 2px solid gainsboro;
+    border-bottom: 2px solid gainsboro;
+}
+.active{
+    background-color: #2563EB;
+    border-radius: 15px;
+}
+.profile:hover {
+    background-color: #1E456F;
+}
+
+.profile.active:hover {
+    background-color: #2563EB;
 }
 .link{
     padding: 8px;
@@ -40,30 +67,32 @@ body{
     color: #E5EDF8;
     font-size: 20px;
 }
-.link:hover, .profile:hover{
-    background-color: #1E456F;
-}
-.profile{
+.profile {
     display: flex;
     align-items: center;
     gap: 10px;
     color: #EFF6FF;
     text-decoration: none;
-    padding: 8px;
-    border-radius: 15px;
+    padding: 8px 8px 20px 8px;
+    /* border-radius: 15px; */
 }
-.profile.active, .profile.active:hover{
-    background-color: #2563EB;
+.Profile{
+    border-bottom: 2px solid gainsboro;
+    padding-bottom: 10px;
 }
-.avatar{
+.profile:hover{
+    background-color: #1E456F;
+    border-radius: 20px;
+}
+.avatar {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background-color: #7DD3FC;
-    color: #0F2A4A;
+    background-color: #10C993;
+    color: #FFFFFF;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     font-weight: bold;
 }
 .logout-btn{
@@ -90,7 +119,15 @@ body{
     align-items: center;
     gap: 20px;
     padding: 25px 30px;
-    background: linear-gradient(135deg, #0F2A4A, #2563EB);
+    background: 
+        radial-gradient(ellipse 45% 130% at 103% 120%, #FFFFFF38 60%, transparent 61%),
+        radial-gradient(ellipse 55% 110% at 100% 125%, #FFFFFF24 65%, transparent 66%),
+        linear-gradient(
+        110deg,
+        #3A2BC4,
+        #0099E6,
+        #0BE8A0
+    );
     color: #EFF6FF;
     border-radius: 25px;
     border-bottom: 8px solid #7DD3FC;
@@ -116,7 +153,7 @@ body{
 
 /* ---------- Edit form ---------- */
 .editbox{
-    background-color: white;
+    background: linear-gradient(135deg, #EEF2FF, #CDEBFA);
     border-radius: 25px;
     padding: 30px;
     color: #0F2A4A;
@@ -174,14 +211,12 @@ label[for="password"], label[for="confirm"]{ grid-row: 3; }
     transition: transform 0.2s;
 }
 .cancel{
-    background-color: white;
-    color: #0F2A4A;
-    border: 2px solid #BFDBFE;
+    background: #FFFFFF;
+    border-color: #9FD8EE;
+    color: #3A2BC4;
 }
 .save{
-    background-color: #2563EB;
-    color: white;
-    border: none;
+    background: linear-gradient(110deg, #3A2BC4, #0099E6, #0BE8A0);
 }
 .cancel:hover, .save:hover{
     transform: translateY(-3px);

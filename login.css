@@ -5,7 +5,7 @@
 }
 body{
     min-height: 100vh;
-    background-color: #EFF6FF;
+    background: linear-gradient(135deg, #04245C, #0757C9, #1B1E86);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -20,7 +20,10 @@ body{
 .leftside{
     height: 100%;
     width: 50%;
-    background-color: #0F2A4A;
+    background:
+    radial-gradient(ellipse 130% 75% at -25% 52%, transparent 68%, #1596D23D 69%, transparent 92%),
+    radial-gradient(ellipse 150% 55% at -20% 105%, #0B5FC480 60%, transparent 61%),
+    linear-gradient(180deg, #021B48, #04367A, #042A66);
     /* border-radius: 20px; */
     padding: 10px 30px 20px 40px;
     display: flex;
@@ -55,20 +58,20 @@ span{
 .todo{
     width: 90%;
     height: 100px;
-    background-color: antiquewhite;
+    background: linear-gradient(135deg, #E3D4FF, #A873FA);
     border-radius: 15px;
 }
 #box1{
-    background-color: #FECACA;
+    background: linear-gradient(135deg, #FFC4CC, #FF5F95);
 }
 #box2{
-    background-color:#BAE6FD ;
+    background: linear-gradient(135deg, #BDEBFF, #2BB5FF);
 }
 #box3{
-    background-color: #BBF7D0;
+    background: linear-gradient(135deg, #B5FAD3, #2FE3A8);
 }
 #box4{
-    background-color: #FEF08A;
+    background: linear-gradient(135deg, #FFE5B8, #FFAD3D);
 }
 .box::before{
     content: "";
@@ -91,7 +94,7 @@ span{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: #DDD6FE;
+    background: linear-gradient(135deg, #E3D4FF, #A873FA);
 }
 .list{
     display: flex;
@@ -110,7 +113,7 @@ label{
 .rightside{
     height: 100%;
     width: 50%;
-    background-color: white;
+    background: linear-gradient(135deg, #EEF2FF, #CDEBFA);
     /* border-radius: 20px; */
     padding: 40px;
     display: flex;
@@ -139,7 +142,7 @@ label{
     padding: 12px;
     border: none;
     border-radius: 30px;
-    background-color: #2563EB;
+    background: linear-gradient(110deg, #3A2BC4, #0099E6, #0BE8A0);
     color: white;
     font-size: 16px;
     cursor: pointer;
